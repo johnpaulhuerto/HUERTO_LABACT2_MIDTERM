@@ -1,0 +1,9 @@
+C:\Users\win\source\repos\HUERTO_LABACT2\HUERTO_LABACT2\obj\Debug\HUERTO_LABACT2.csproj.AssemblyReference.cache
+C:\Users\win\source\repos\HUERTO_LABACT2\HUERTO_LABACT2\obj\Debug\HUERTO_LABACT2.Properties.Resources.resources
+C:\Users\win\source\repos\HUERTO_LABACT2\HUERTO_LABACT2\obj\Debug\HUERTO_LABACT2.csproj.GenerateResource.cache
+C:\Users\win\source\repos\HUERTO_LABACT2\HUERTO_LABACT2\obj\Debug\HUERTO_LABACT2.csproj.CoreCompileInputs.cache
+C:\Users\win\source\repos\HUERTO_LABACT2\HUERTO_LABACT2\bin\Debug\HUERTO_LABACT2.exe.config
+C:\Users\win\source\repos\HUERTO_LABACT2\HUERTO_LABACT2\bin\Debug\HUERTO_LABACT2.exe
+C:\Users\win\source\repos\HUERTO_LABACT2\HUERTO_LABACT2\bin\Debug\HUERTO_LABACT2.pdb
+C:\Users\win\source\repos\HUERTO_LABACT2\HUERTO_LABACT2\obj\Debug\HUERTO_LABACT2.exe
+C:\Users\win\source\repos\HUERTO_LABACT2\HUERTO_LABACT2\obj\Debug\HUERTO_LABACT2.pdb
